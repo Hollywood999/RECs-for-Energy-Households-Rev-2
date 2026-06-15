@@ -1,0 +1,39 @@
+# ---------------------------------------------------------------------------
+# Python dependencies for this data-science project.
+# Install with:  pip install -r requirements.txt
+# Versions are intentionally unpinned; pin them once the environment is
+# validated (e.g. `pip freeze > requirements.lock.txt`).
+# ---------------------------------------------------------------------------
+
+# Core data stack
+pandas
+numpy
+scikit-learn
+statsmodels
+
+# Gradient boosting
+xgboost
+lightgbm
+catboost
+
+# Data I/O & external sources
+pyreadstat        # read/write SPSS, Stata, SAS files
+requests          # HTTP client
+census            # US Census Bureau API wrapper
+
+# Geospatial
+geopandas
+mapclassify       # choropleth classification schemes
+
+# Visualization
+matplotlib
+
+# Model interpretation & uncertainty quantification
+shap              # feature attributions
+mapie             # conformal prediction / prediction intervals
+
+# Configuration
+python-dotenv     # load environment variables from .env
+
+# Testing
+pytest
