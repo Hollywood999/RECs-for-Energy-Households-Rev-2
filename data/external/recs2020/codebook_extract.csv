@@ -1,0 +1,800 @@
+variable,type,description,section
+DOEID,Num,Unique identifier for each respondent,ADMIN
+REGIONC,Char,Census Region,GEOGRAPHY
+DIVISION,Char,"Census Division, Mountain Division is divided into North and South for RECS purposes",GEOGRAPHY
+STATE_FIPS,Char,State Federal Information Processing System Code,GEOGRAPHY
+state_postal,Char,State Postal Code,GEOGRAPHY
+state_name,Char,State Name,GEOGRAPHY
+BA_climate,Char,Building America Climate Zone,ADMIN
+IECC_climate_code,Char,2012 International Energy Conservation Code climate code,ADMIN
+UATYP10,Char,2010 Census Urban Type Code,ADMIN
+HDD65,Num,"Heating degree days in 2020, base temperature 65F; Derived from the weighted temperatures of nearby weather stations",WEATHER
+CDD65,Num,"Cooling degree days in 2020, base temperature 65F; Derived from the weighted temperatures of nearby weather stations",WEATHER
+HDD30YR_PUB,Num,"Heating degree days, 30-year average 1981-2010, base temperature 65F; Taken from nearest weather station, inoculated with random errors",WEATHER
+CDD30YR_PUB,Num,"Cooling degree days, 30-year average 1981-2010, base temperature 65F; Taken from nearest weather station, inoculated with random errors",WEATHER
+TYPEHUQ,Num,Type of housing unit,YOUR HOME
+CELLAR,Num,Housing unit over a basement,YOUR HOME
+CRAWL,Num,Housing unit over a crawlspace,YOUR HOME
+CONCRETE,Num,Housing unit over a concrete slab,YOUR HOME
+BASEOTH,Num,Housing unit over some other foundation,YOUR HOME
+BASEFIN,Num,Finished basement,YOUR HOME
+ATTIC,Num,Attic above the housing unit,YOUR HOME
+ATTICFIN,Num,Finished attic,YOUR HOME
+STORIES,Num,Number of stories in a single-family home,YOUR HOME
+PRKGPLC1,Num,Attached garage,YOUR HOME
+SIZEOFGARAGE,Num,Size of attached garage,YOUR HOME
+KOWNRENT,Num,Own or rent,YOUR HOME
+YEARMADERANGE,Num,Range when housing unit was built,YOUR HOME
+BEDROOMS,Num,Number of bedrooms (top-coded),YOUR HOME
+NCOMBATH,Num,Number of full bathrooms (top-coded),YOUR HOME
+NHAFBATH,Num,Number of half bathrooms (top-coded),YOUR HOME
+OTHROOMS,Num,Number of other rooms (top-coded),YOUR HOME
+TOTROOMS,Num,"Total number of rooms in the housing unit, excluding bathrooms; a derived variable",YOUR HOME
+STUDIO,Num,Studio apartment; a derived variable,YOUR HOME
+WALLTYPE,Num,Major outside wall material,YOUR HOME
+ROOFTYPE,Num,Major roofing material; 'Not applicable' applies to apartment buildings with 5 or more units,YOUR HOME
+HIGHCEIL,Num,Any high ceilings; 'Not applicable' applies to mobile homes,YOUR HOME
+DOOR1SUM,Num,Number of sliding glass or French doors,YOUR HOME
+WINDOWS,Num,Number of windows,YOUR HOME
+TYPEGLASS,Num,Type of glass in most windows,YOUR HOME
+ORIGWIN,Num,Mostly original windows in home,YOUR HOME
+WINFRAME,Num,Window frame material,YOUR HOME
+TREESHAD,Num,Any large shade trees,YOUR HOME
+ADQINSUL,Num,Level of insulation; respondent-reported,YOUR HOME
+DRAFTY,Num,How often home is drafty,YOUR HOME
+UGASHERE,Num,Natural gas available in neighborhood; respondent-reported,YOUR HOME
+SWIMPOOL,Num,Has swimming pool,YOUR HOME
+MONPOOL,Num,Months swimming pool used in the past year,YOUR HOME
+POOLPUMP,Num,Has variable-speed pool pump,YOUR HOME
+FUELPOOL,Num,Fuel used for heating swimming pool,YOUR HOME
+RECBATH,Num,Have hot tub,YOUR HOME
+MONTUB,Num,Months hot tub used in the past year,YOUR HOME
+FUELTUB,Num,Fuel used for heating hot tub,YOUR HOME
+NUMFRIG,Num,Number of refrigerators used,APPLIANCES
+SIZRFRI1,Num,Size of most-used refrigerator,APPLIANCES
+TYPERFR1,Num,Door arrangement of most-used refrigerator,APPLIANCES
+AGERFRI1,Num,Age of most-used refrigerator,APPLIANCES
+ICE,Num,Have through-the-door ice on most-used refrigerator,APPLIANCES
+SIZRFRI2,Num,Size of second-most-used refrigerator,APPLIANCES
+TYPERFR2,Num,Door arrangement of second-most-used refrigerator,APPLIANCES
+AGERFRI2,Num,Age of second-most-used refrigerator,APPLIANCES
+LOCRFRI2,Num,Location of second-most-used refrigerator,APPLIANCES
+WINECHILL,Num,Has wine chiller,APPLIANCES
+NUMFREEZ,Num,Number of separate freezers used,APPLIANCES
+UPRTFRZR,Num,Door arrangement of most-used freezer,APPLIANCES
+SIZFREEZ,Num,Size of most-used freezer,APPLIANCES
+FREEZER,Num,Defrosting type of most-used freezer,APPLIANCES
+AGEFRZR,Num,Age of most-used freezer,APPLIANCES
+RANGE,Num,Number of ranges (single appliance with both a cooktop and an oven),APPLIANCES
+COOKTOP,Num,Number of separate cooktops,APPLIANCES
+OVEN,Num,Number of wall ovens,APPLIANCES
+RANGEFUEL,Num,Fuel used by range,APPLIANCES
+RANGEINDT,Num,Range has induction cooktop,APPLIANCES
+RCOOKUSE,Num,Frequency of use of cooktop part of range per week,APPLIANCES
+ROVENUSE,Num,Frequency of use of oven part of range per week,APPLIANCES
+COOKTOPFUEL,Num,Fuel used by separate cooktop,APPLIANCES
+COOKTOPINDT,Num,Separate cooktop is induction,APPLIANCES
+COOKTOPUSE,Num,Frequency of separate cooktop use per week,APPLIANCES
+OVENFUEL,Num,Fuel used by wall oven,APPLIANCES
+OVENUSE,Num,Frequency of wall oven use per week,APPLIANCES
+MICRO,Num,Number of microwaves,APPLIANCES
+AMTMICRO,Num,Frequency of microwave use per week,APPLIANCES
+OUTGRILLFUEL,Num,Fuel used by outdoor grill,APPLIANCES
+OUTGRILL,Num,Outdoor grill used; a derived variable,APPLIANCES
+NUMMEAL,Num,Frequency hot meals are cooked,APPLIANCES
+USECOFFEE,Num,How often electric coffee maker is used per week,APPLIANCES
+TOAST,Num,Toaster used at least once per week,APPLIANCES
+TOASTOVN,Num,Toaster oven used at least once per week,APPLIANCES
+CROCKPOT,Num,Crock-Pot or slow cooker used at least once per week,APPLIANCES
+PRSSCOOK,Num,Instant Pot or electric pressure cooker used at least once per week,APPLIANCES
+RICECOOK,Num,Rice cooker used at least once per week,APPLIANCES
+BLENDER,Num,Blender or juicer used at least once per week,APPLIANCES
+APPOTHER,Num,Any other small kitchen appliance used at least once per week,APPLIANCES
+ELFOOD,Num,Electricity used for cooking; a derived variable,APPLIANCES
+LPCOOK,Num,Propane used for cooking; a derived variable,APPLIANCES
+UGCOOK,Num,Natural gas used for cooking; a derived variable,APPLIANCES
+DISHWASH,Num,Has dishwasher,APPLIANCES
+DWASHUSE,Num,Frequency of dishwasher use per week,APPLIANCES
+DWCYCLE,Num,Dishwasher cycle type,APPLIANCES
+AGEDW,Num,Age of dishwasher,APPLIANCES
+CWASHER,Num,Has clothes washer in home,APPLIANCES
+TOPFRONT,Num,Top- or front-loading clothes washer,APPLIANCES
+WASHLOAD,Num,Frequency of clothes washer use per week,APPLIANCES
+WASHTEMP,Num,Water temperature used for clothes washer wash cycle,APPLIANCES
+AGECWASH,Num,Age of clothes washer,APPLIANCES
+DRYER,Num,Has clothes dryer in home,APPLIANCES
+DRYRFUEL,Num,Fuel used by clothes dryer,APPLIANCES
+DRYRUSE,Num,Frequency of clothes dryer use per week,APPLIANCES
+AGECDRYER,Num,Age of clothes dryer,APPLIANCES
+TVCOLOR,Num,Number of televisions used,ELECTRONICS
+TVSIZE1,Num,Size of most-used TV,ELECTRONICS
+TVTYPE1,Num,Display type of most-used TV,ELECTRONICS
+TVUSE1,Num,Main use of most-used TV,ELECTRONICS
+TVONWD1,Num,Most-used TV usage on weekdays in hours per day,ELECTRONICS
+TVONWE1,Num,Most-used TV usage on weekends in hours per day,ELECTRONICS
+TVSIZE2,Num,Size of second-most-used TV,ELECTRONICS
+TVTYPE2,Num,Display type of second-most-used TV,ELECTRONICS
+TVUSE2,Num,Main use of second-most-used TV,ELECTRONICS
+TVONWD2,Num,Second-most-used TV usage on weekdays in hours per day,ELECTRONICS
+TVONWE2,Num,Second-most-used TV usage on weekends in hours per day,ELECTRONICS
+TVSIZE3,Num,Third-most-used TV size,ELECTRONICS
+TVTYPE3,Num,Display type of third-most-used TV,ELECTRONICS
+TVUSE3,Num,Main use of third-most-used TV,ELECTRONICS
+TVONWD3,Num,Third-most-used TV usage on weekdays in hours per day,ELECTRONICS
+TVONWE3,Num,Third-most-used TV usage on weekends in hours per day,ELECTRONICS
+CABLESAT,Num,Number of cable or satellite boxes without DVR used,ELECTRONICS
+COMBODVR,Num,Number of cable or satellite boxes with DVR used,ELECTRONICS
+SEPDVR,Num,Number of separate DVRs used,ELECTRONICS
+INTSTREAM,Num,Number of over-the-top internet streaming devices for TV used,ELECTRONICS
+PLAYSTA,Num,Number of video game consoles used,ELECTRONICS
+DVD,Num,Number of DVD or Blu-ray players used,ELECTRONICS
+VCR,Num,Number of VCRs used,ELECTRONICS
+TVAUDIOSYS,Num,Number of home theater or audio systems used,ELECTRONICS
+DESKTOP,Num,Number of desktop computers used,ELECTRONICS
+NUMLAPTOP,Num,Number of laptop computers used,ELECTRONICS
+NUMTABLET,Num,Number of tablet computers or e-readers used,ELECTRONICS
+ELPERIPH,Num,"Number of printers, scanners, fax machines, or copiers used",ELECTRONICS
+NUMSMPHONE,Num,Number of smartphones used,ELECTRONICS
+CELLPHONE,Num,Number of other cell phones used,ELECTRONICS
+TELLWORK,Num,Any household member teleworking,ELECTRONICS
+TELLDAYS,Num,Number of days teleworking in the past week,ELECTRONICS
+TLDESKTOP,Num,Desktop computer used for teleworking,ELECTRONICS
+TLLAPTOP,Num,Laptop computer used for teleworking,ELECTRONICS
+TLTABLET,Num,Tablet used for teleworking,ELECTRONICS
+TLMONITOR,Num,External monitor used for teleworking,ELECTRONICS
+TLOTHER,Num,Any other computer equipment used for teleworking,ELECTRONICS
+ONLNEDUC,Num,Any household member receiving online K-12 distance learning or online college courses,ELECTRONICS
+INTERNET,Num,Internet access at home,ELECTRONICS
+INTYPECELL,Num,Have Internet access using cellular data,ELECTRONICS
+INTYPEBROAD,Num,Have Internet access using broadband service,ELECTRONICS
+INTYPEOTH,Num,"Have Internet access using satellite, dial-up, or other service",ELECTRONICS
+SMARTSPK,Num,Number of smart speakers,ELECTRONICS
+SSLIGHT,Num,Use smart speakers to control lighting,ELECTRONICS
+SSTEMP,Num,Use smart speakers to control temperature,ELECTRONICS
+SSSECURE,Num,"Use smart speakers to control security system, cameras, or locks",ELECTRONICS
+SSTV,Num,Use smart speakers to control TV or peripherals,ELECTRONICS
+SSOTHER,Num,Use smart speakers to control some other device,ELECTRONICS
+HEATHOME,Num,Space heating equipment used,SPACE HEATING
+DNTHEAT,Num,"No space heating equipment, or unused space heating equipment; a derived variable",SPACE HEATING
+HEATAPT,Num,Main heating equipment serves multiple housing units in building,SPACE HEATING
+EQUIPM,Num,Main space heating equipment type,SPACE HEATING
+FUELHEAT,Num,Main space heating fuel,SPACE HEATING
+EQUIPAGE,Num,Age of main space heating equipment,SPACE HEATING
+GEOHP,Num,Main central heat pump is geothermal or ground source,SPACE HEATING
+EQUIPAUXTYPE,Num,Secondary space heating equipment type,SPACE HEATING
+EQUIPAUX,Num,Secondary space heating equipment used; a derived variable,SPACE HEATING
+FUELAUX,Num,Secondary space heating fuel,SPACE HEATING
+USEEQUIPAUX,Num,Secondary heating equipment usage,SPACE HEATING
+NUMPORTEL,Num,Number of portable electric heaters used,SPACE HEATING
+NUMFIREPLC,Num,Number of fireplaces used,SPACE HEATING
+NUMDLHP,Num,Number of ductless heat pump units used for heating,SPACE HEATING
+BASEHEAT,Num,Heating used in basement,SPACE HEATING
+ATTCHEAT,Num,Heating used in attic,SPACE HEATING
+GARGHEAT,Num,Heating used in attached garage,SPACE HEATING
+HUMIDTYPE,Num,Type of humidifier used,SPACE HEATING
+NUMPORTHUM,Num,Number of portable humidifiers used,SPACE HEATING
+USEHUMID,Num,Humidifier household usage,SPACE HEATING
+ELWARM,Num,Electricity used for space heating; a derived variable,SPACE HEATING
+UGWARM,Num,Natural gas used for space heating; a derived variable,SPACE HEATING
+LPWARM,Num,Propane used for space heating; a derived variable,SPACE HEATING
+FOWARM,Num,Fuel oil used for space heating; a derived variable,SPACE HEATING
+WDWARM,Num,Wood used for space heating; a derived variable,SPACE HEATING
+AIRCOND,Num,Air conditioning equipment used,AIR CONDITIONING
+COOLAPT,Num,Main air conditioning equipment serves multiple housing units in building,AIR CONDITIONING
+ACEQUIPM_PUB,Num,Main air conditioning equipment type - public file variable,AIR CONDITIONING
+ACEQUIPAGE,Num,Age of main air conditioning equipment,AIR CONDITIONING
+ACEQUIPAUXTYPE_PUB,Num,Secondary air conditioning equipment type - public file variable,AIR CONDITIONING
+NUMDLHPAC,Num,Number of ductless heat pump units used for air conditioning,AIR CONDITIONING
+NUMWWAC,Num,Number of window or wall air conditioners used,AIR CONDITIONING
+NUMPORTAC,Num,Number of portable air conditioners used,AIR CONDITIONING
+BASECOOL,Num,Air conditioning used in basement,AIR CONDITIONING
+ATTCCOOL,Num,Air conditioning used in attic,AIR CONDITIONING
+GARGCOOL,Num,Air conditioning used in attached garage,AIR CONDITIONING
+NUMCFAN,Num,Number of ceiling fans used,AIR CONDITIONING
+NUMFLOORFAN,Num,Number of floor or window fans used,AIR CONDITIONING
+USECFAN,Num,Most-used ceiling fan usage,AIR CONDITIONING
+HOUSEFAN,Num,Any whole house cooling fans used,AIR CONDITIONING
+ATTICFAN,Num,Any attic exhaust fans used,AIR CONDITIONING
+DEHUMTYPE,Num,Type of dehumidifier used,AIR CONDITIONING
+NUMPORTDEHUM,Num,Number of portable dehumidifiers used,AIR CONDITIONING
+USEDEHUM,Num,Dehumidifier usage,AIR CONDITIONING
+ELCOOL,Num,Electricity used for air conditioning; a derived variable,AIR CONDITIONING
+TYPETHERM,Num,Type of thermostat used,THERMOSTAT
+HEATCNTL,Num,Winter temperature control method,THERMOSTAT
+TEMPHOME,Num,Winter thermostat setting or temperature in home when someone is home during the day,THERMOSTAT
+TEMPGONE,Num,Winter thermostat setting or temperature in home when no one is home during the day,THERMOSTAT
+TEMPNITE,Num,Winter thermostat setting or temperature in home at night,THERMOSTAT
+COOLCNTL,Num,Summer temperature control method,THERMOSTAT
+TEMPHOMEAC,Num,Summer thermostat setting or temperature in home when someone is home during the day,THERMOSTAT
+TEMPGONEAC,Num,Summer thermostat setting or temperature in home when no one is home during the day,THERMOSTAT
+TEMPNITEAC,Num,Summer thermostat setting or temperature in home at night,THERMOSTAT
+H2OAPT,Num,Water heating equipment serves multiple housing units in building,WATER HEATING
+H2OMAIN,Num,Location of main water heating equipment in single-family home,WATER HEATING
+WHEATSIZ,Num,Main water heater size,WATER HEATING
+WHEATBKT,Num,Main water heater has blanket,WATER HEATING
+WHEATAGE,Num,Main water heater age,WATER HEATING
+FUELH2O,Num,Fuel used by main water heater,WATER HEATING
+MORETHAN1H2O,Num,Has more than one water heater,WATER HEATING
+FUELH2O2,Num,Fuel used by secondary water heater,WATER HEATING
+ELWATER,Num,Electricity used for water heating; a derived variable,WATER HEATING
+FOWATER,Num,Fuel oil used for water heating; a derived variable,WATER HEATING
+LPWATER,Num,Propane used for water heating; a derived variable,WATER HEATING
+SOLWATER,Num,Solar used for water heating; a derived variable,WATER HEATING
+WDWATER,Num,Wood used for water heating; a derived variable,WATER HEATING
+UGWATER,Num,Natural gas used for water heating; a derived variable,WATER HEATING
+LGTIN1TO4,Num,Number of inside light bulbs turned on 1 to 4 hours per day,LIGHTING
+LGTIN4TO8,Num,Number of inside light bulbs turned on 4 to 8 hours per day,LIGHTING
+LGTINMORE8,Num,Number of inside light bulbs turned on more than 8 hours per day,LIGHTING
+LGTINLED,Num,Portion of inside light bulbs that are LED,LIGHTING
+LGTINCFL,Num,Portion of inside light bulbs that are CFL,LIGHTING
+LGTINCAN,Num,Portion of inside light bulbs that are incandescent or halogen,LIGHTING
+LGTOUTANY,Num,Any outside light bulbs left on all night,LIGHTING
+LGTOUTNITE,Num,Number of outside light bulbs left on all night,LIGHTING
+LGTOUTLED,Num,Any outside LED bulbs left on all night,LIGHTING
+LGTOUTCFL,Num,Any outside CFL bulbs left on all night,LIGHTING
+LGTOUTCAN,Num,Any outside incandescent or halogen bulbs left on all night,LIGHTING
+ELPAY,Num,Who pays for electricity,ENERGY BILLS
+NGPAY,Num,Who pays for natural gas,ENERGY BILLS
+LPGPAY,Num,Who pays for propane,ENERGY BILLS
+FOPAY,Num,Who pays for fuel oil,ENERGY BILLS
+SMARTMETER,Num,Home has an electricity smart meter,ENERGY BILLS
+INTDATAACC,Num,Household member has viewed smart meter interval data,ENERGY BILLS
+MEDICALDEV,Num,Any medical devices used at home,ENERGY BILLS
+POWEROUT,Num,Any power outages for at least 24 hours in the past year,ENERGY BILLS
+WHYPOWEROUT,Num,Reason for power outage,ENERGY BILLS
+BACKUP,Num,Has back-up generator,ENERGY BILLS
+SOLAR,Num,On-site electricity generation from solar; 'Not applicable' applies to apartment buildings with 2 or more units.,ENERGY BILLS
+ELOTHER,Num,"Electricity used, other than for space heating, water heating, air conditioning, or cooking; a derived variable",ENERGY BILLS
+UGOTH,Num,"Natural gas used, other than for space heating, water heating, or cooking; a derived variable",ENERGY BILLS
+LPOTHER,Num,"Propane used, other than for space heating, water heating, or cooking; a derived variable",ENERGY BILLS
+FOOTHER,Num,"Fuel oil used, other than for space heating or water heating; a derived variable",ENERGY BILLS
+USEEL,Num,Electricity used; a derived variable,ENERGY BILLS
+USENG,Num,Natural gas used; a derived variable,ENERGY BILLS
+USELP,Num,Propane used; a derived variable,ENERGY BILLS
+USEFO,Num,Fuel oil used; a derived variable,ENERGY BILLS
+USESOLAR,Num,Solar thermal used; a derived variable,ENERGY BILLS
+USEWOOD,Num,Wood used; a derived variable,ENERGY BILLS
+ALLELEC,Num,"Household only uses electricity. Does not use natural gas, propane, fuel oil, or wood; a derived variable",ENERGY BILLS
+HHSEX,Num,Respondent sex,HOUSEHOLD CHARACTERISTICS
+HHAGE,Num,Respondent age (top-coded),HOUSEHOLD CHARACTERISTICS
+EMPLOYHH,Num,Respondent employment status,HOUSEHOLD CHARACTERISTICS
+EDUCATION,Num,Highest level of education completed by respondent,HOUSEHOLD CHARACTERISTICS
+SDESCENT,Num,Respondent is Hispanic or Latino,HOUSEHOLD CHARACTERISTICS
+HOUSEHOLDER_RACE,Num,Householder (respondent) race,HOUSEHOLD CHARACTERISTICS
+NHSLDMEM,Num,Number of household members (top-coded),HOUSEHOLD CHARACTERISTICS
+NUMCHILD,Num,Number of household members age 17 or younger (top-coded),HOUSEHOLD CHARACTERISTICS
+NUMADULT1,Num,Number of household members age 18 to 64,HOUSEHOLD CHARACTERISTICS
+NUMADULT2,Num,Number of household members age 65 or older,HOUSEHOLD CHARACTERISTICS
+ATHOME,Num,Number of weekdays someone is at home most or all of the day,HOUSEHOLD CHARACTERISTICS
+MONEYPY,Num,Annual gross household income for the past year,HOUSEHOLD CHARACTERISTICS
+SCALEB,Num,Frequency of reducing or forgoing basic necessities due to home energy bill,ENERGY ASSISTANCE
+SCALEG,Num,Frequency of keeping home at unhealthy temperature,ENERGY ASSISTANCE
+SCALEE,Num,Frequency of receiving disconnection notice,ENERGY ASSISTANCE
+PAYHELP,Num,Received energy assistance to help pay energy bills after disconnection notice,ENERGY ASSISTANCE
+NOHEATBROKE,Num,Unable to use heating equipment in the past year because equipment was broken and could not afford repair or replacement,ENERGY ASSISTANCE
+NOHEATEL,Num,Unable to use heating equipment in the past year because could not afford electricity and it was disconnected,ENERGY ASSISTANCE
+NOHEATNG,Num,Unable to use heating equipment in the past year because could not afford natural gas and it was disconnected,ENERGY ASSISTANCE
+NOHEATBULK,Num,Unable to use heating equipment in the past year because could not afford bulk fuel delivery,ENERGY ASSISTANCE
+NOHEATDAYS,Num,Number of days unable to use heating equipment in the past year,ENERGY ASSISTANCE
+NOHEATHELP,Num,Received energy assistance to help restore heating,ENERGY ASSISTANCE
+COLDMA,Num,Medical attention needed because home was too cold,ENERGY ASSISTANCE
+NOACBROKE,Num,Unable to use air conditioning equipment in the past year because equipment was broken and could not afford repair or replacement,ENERGY ASSISTANCE
+NOACEL,Num,Unable to use air conditioning equipment in the past year because could not afford electricity and it was disconnected,ENERGY ASSISTANCE
+NOACDAYS,Num,Number of days unable to use air conditioning equipment in the past year,ENERGY ASSISTANCE
+NOACHELP,Num,Received energy assistance to help restore air conditioning,ENERGY ASSISTANCE
+HOTMA,Num,Medical attention needed because home was too hot,ENERGY ASSISTANCE
+ENERGYASST,Num,Ever participated in home energy assistance program,ENERGY ASSISTANCE
+ENERGYASST20,Num,Received home energy assistance in 2020,ENERGY ASSISTANCE
+ENERGYASST19,Num,Received home energy assistance in 2019,ENERGY ASSISTANCE
+ENERGYASST18,Num,Received home energy assistance in 2018,ENERGY ASSISTANCE
+ENERGYASST17,Num,Received home energy assistance in 2017,ENERGY ASSISTANCE
+ENERGYASST16,Num,Received home energy assistance in 2016,ENERGY ASSISTANCE
+ENERGYASSTOTH,Num,Received home energy assistance in some other year,ENERGY ASSISTANCE
+SQFTEST,Num,Respondent-reported square footage (rounded to the nearest 10),YOUR HOME
+SQFTRANGE,Num,Respondent-reported square footage range,YOUR HOME
+SQFTINCB,Num,Respondent-reported square footage includes basement,YOUR HOME
+SQFTINCA,Num,Respondent-reported square footage includes attic,YOUR HOME
+SQFTINCG,Num,Respondent-reported square footage includes garage,YOUR HOME
+TOTSQFT_EN,Num,"Total energy-consuming area (square footage) of the housing unit. Includes all main living areas; all basements; heated, cooled, or finished attics; and heating or cooled garages. For single-family housing units this is derived using the respondent-reported square footage (SQFTEST) and adjusted using the ""include"" variables (e.g., SQFTINCB), where applicable. For apartments and mobile homes this is the respondent-reported square footage. A derived variable rounded to the nearest 10",YOUR HOME
+TOTHSQFT,Num,Square footage of the housing unit that is heated by space heating equipment. A derived variable rounded to the nearest 10,YOUR HOME
+TOTCSQFT,Num,"Square footage of the housing unit that is cooled by air-conditioning equipment or evaporative cooler, a derived variable rounded to the nearest 10",YOUR HOME
+ZACEQUIPAGE,Num,Imputation indicator for ACEQUIPAGE,AIR CONDITIONING
+ZADQINSUL,Num,Imputation indicator for ADQINSUL,YOUR HOME
+ZAGECDRYER,Num,Imputation indicator for AGECDRYER,APPLIANCES
+ZAGECWASH,Num,Imputation indicator for AGECWASH,APPLIANCES
+ZAGEDW,Num,Imputation indicator for AGEDW,APPLIANCES
+ZAGEFRZR,Num,Imputation indicator for AGEFRZR,APPLIANCES
+ZAGERFRI1,Num,Imputation indicator for AGERFRI1,APPLIANCES
+ZAGERFRI2,Num,Imputation indicator for AGERFRI2,APPLIANCES
+ZAIRCOND,Num,Imputation indicator for AIRCOND,AIR CONDITIONING
+ZAMTMICRO,Num,Imputation indicator for AMTMICRO,APPLIANCES
+ZATHOME,Num,Imputation indicator for ATHOME,HOUSEHOLD CHARACTERISTICS
+ZATTCCOOL,Num,Imputation indicator for ATTCCOOL,AIR CONDITIONING
+ZATTCHEAT,Num,Imputation indicator for ATTCHEAT,SPACE HEATING
+ZATTIC,Num,Imputation indicator for ATTIC,YOUR HOME
+ZATTICFAN,Num,Imputation indicator for ATTICFAN,AIR CONDITIONING
+ZATTICFIN,Num,Imputation indicator for ATTICFIN,YOUR HOME
+ZBACKUP,Num,Imputation indicator for BACKUP,ENERGY BILLS
+ZBASECOOL,Num,Imputation indicator for BASECOOL,AIR CONDITIONING
+ZBASEFIN,Num,Imputation indicator for BASEFIN,YOUR HOME
+ZBASEHEAT,Num,Imputation indicator for BASEHEAT,SPACE HEATING
+ZBASEOTH,Num,Imputation indicator for BASEOTH,YOUR HOME
+ZBEDROOMS,Num,Imputation indicator for BEDROOMS,YOUR HOME
+ZBLENDER,Num,Imputation indicator for BLENDER,APPLIANCES
+ZCABLESAT,Num,Imputation indicator for CABLESAT,ELECTRONICS
+ZCELLAR,Num,Imputation indicator for CELLAR,YOUR HOME
+ZCELLPHONE,Num,Imputation indicator for CELLPHONE,ELECTRONICS
+ZCOLDMA,Num,Imputation indicator for COLDMA,ENERGY ASSISTANCE
+ZCOMBODVR,Num,Imputation indicator for COMBODVR,ELECTRONICS
+ZCONCRETE,Num,Imputation indicator for CONCRETE,YOUR HOME
+ZCOOKTOP,Num,Imputation indicator for COOKTOP,APPLIANCES
+ZCOOKTOPFUEL,Num,Imputation indicator for COOKTOPFUEL,APPLIANCES
+ZCOOKTOPINDT,Num,Imputation indicator for COOKTOPINDT,APPLIANCES
+ZCOOKTOPUSE,Num,Imputation indicator for COOKTOPUSE,APPLIANCES
+ZCOOLAPT,Num,Imputation indicator for COOLAPT,AIR CONDITIONING
+ZCOOLCNTL,Num,Imputation indicator for COOLCNTL,AIR CONDITIONING
+ZCRAWL,Num,Imputation indicator for CRAWL,YOUR HOME
+ZCROCKPOT,Num,Imputation indicator for CROCKPOT,APPLIANCES
+ZCWASHER,Num,Imputation indicator for CWASHER,APPLIANCES
+ZDEHUMTYPE,Num,Imputation indicator for DEHUMTYPE,AIR CONDITIONING
+ZDESKTOP,Num,Imputation indicator for DESKTOP,ELECTRONICS
+ZDISHWASH,Num,Imputation indicator for DISHWASH,APPLIANCES
+ZDOOR1SUM,Num,Imputation indicator for DOOR1SUM,YOUR HOME
+ZDRAFTY,Num,Imputation indicator for DRAFTY,YOUR HOME
+ZDRYER,Num,Imputation indicator for DRYER,APPLIANCES
+ZDRYRFUEL,Num,Imputation indicator for DRYRFUEL,APPLIANCES
+ZDRYRUSE,Num,Imputation indicator for DRYRUSE,APPLIANCES
+ZDVD,Num,Imputation indicator for DVD,ELECTRONICS
+ZDWASHUSE,Num,Imputation indicator for DWASHUSE,APPLIANCES
+ZDWCYCLE,Num,Imputation indicator for DWCYCLE,APPLIANCES
+ZEDUCATION,Num,Imputation indicator for EDUCATION,HOUSEHOLD CHARACTERISTICS
+ZELPAY,Num,Imputation indicator for ELPAY,ENERGY BILLS
+ZELPERIPH,Num,Imputation indicator for ELPERIPH,ELECTRONICS
+ZEMPLOYHH,Num,Imputation indicator for EMPLOYHH,HOUSEHOLD CHARACTERISTICS
+ZENERGYASST,Num,Imputation indicator for ENERGYASST,ENERGY ASSISTANCE
+ZENERGYASST16,Num,Imputation indicator for ENERGYASST16,ENERGY ASSISTANCE
+ZENERGYASST17,Num,Imputation indicator for ENERGYASST17,ENERGY ASSISTANCE
+ZENERGYASST18,Num,Imputation indicator for ENERGYASST18,ENERGY ASSISTANCE
+ZENERGYASST19,Num,Imputation indicator for ENERGYASST19,ENERGY ASSISTANCE
+ZENERGYASST20,Num,Imputation indicator for ENERGYASST20,ENERGY ASSISTANCE
+ZENERGYASSTOTH,Num,Imputation indicator for ENERGYASSTOTH,ENERGY ASSISTANCE
+ZEQUIPAGE,Num,Imputation indicator for EQUIPAGE,SPACE HEATING
+ZEQUIPAUXTYPE,Num,Imputation indicator for EQUIPAUXTYPE,SPACE HEATING
+ZEQUIPM,Num,Imputation indicator for EQUIPM,SPACE HEATING
+ZFOPAY,Num,Imputation indicator for FOPAY,ENERGY BILLS
+ZFREEZER,Num,Imputation indicator for FREEZER,APPLIANCES
+ZFUELAUX,Num,Imputation indicator for FUELAUX,SPACE HEATING
+ZFUELH2O,Num,Imputation indicator for FUELH2O,WATER HEATING
+ZFUELH2O2,Num,Imputation indicator for FUELH2O2,WATER HEATING
+ZFUELHEAT,Num,Imputation indicator for FUELHEAT,SPACE HEATING
+ZFUELPOOL,Num,Imputation indicator for FUELPOOL,YOUR HOME
+ZFUELTUB,Num,Imputation indicator for FUELTUB,YOUR HOME
+ZGARGCOOL,Num,Imputation indicator for GARGCOOL,AIR CONDITIONING
+ZGARGHEAT,Num,Imputation indicator for GARGHEAT,SPACE HEATING
+ZH2OAPT,Num,Imputation indicator for H2OAPT,WATER HEATING
+ZH2OMAIN,Num,Imputation indicator for H2OMAIN,WATER HEATING
+ZHEATAPT,Num,Imputation indicator for HEATAPT,SPACE HEATING
+ZHEATCNTL,Num,Imputation indicator for HEATCNTL,THERMOSTAT
+ZHEATHOME,Num,Imputation indicator for HEATHOME,SPACE HEATING
+ZHHAGE,Num,Imputation indicator for HHAGE,HOUSEHOLD CHARACTERISTICS
+ZHHSEX,Num,Imputation indicator for HHSEX,HOUSEHOLD CHARACTERISTICS
+ZHIGHCEIL,Num,Imputation indicator for HIGHCEIL,YOUR HOME
+ZHOTMA,Num,Imputation indicator for HOTMA,ENERGY ASSISTANCE
+ZHOUSEFAN,Num,Imputation indicator for HOUSEFAN,AIR CONDITIONING
+ZHUMIDTYPE,Num,Imputation indicator for HUMIDTYPE,SPACE HEATING
+ZICE,Num,Imputation indicator for ICE,APPLIANCES
+ZINTERNET,Num,Imputation indicator for INTERNET,ELECTRONICS
+ZINTSTREAM,Num,Imputation indicator for INTSTREAM,ELECTRONICS
+ZINTYPEBROAD,Num,Imputation indicator for INTYPEBROAD,ELECTRONICS
+ZINTYPECELL,Num,Imputation indicator for INTYPECELL,ELECTRONICS
+ZINTYPEOTH,Num,Imputation indicator for INTYPEOTH,ELECTRONICS
+ZKOWNRENT,Num,Imputation indicator for KOWNRENT,YOUR HOME
+ZLGTIN1TO4,Num,Imputation indicator for LGTIN1TO4,LIGHTING
+ZLGTIN4TO8,Num,Imputation indicator for LGTIN4TO8,LIGHTING
+ZLGTINCAN,Num,Imputation indicator for LGTINCAN,LIGHTING
+ZLGTINCFL,Num,Imputation indicator for LGTINCFL,LIGHTING
+ZLGTINLED,Num,Imputation indicator for LGTINLED,LIGHTING
+ZLGTINMORE8,Num,Imputation indicator for LGTINMORE8,LIGHTING
+ZLGTOUTANY,Num,Imputation indicator for LGTOUTANY,LIGHTING
+ZLGTOUTCAN,Num,Imputation indicator for LGTOUTCAN,LIGHTING
+ZLGTOUTCFL,Num,Imputation indicator for LGTOUTCFL,LIGHTING
+ZLGTOUTLED,Num,Imputation indicator for LGTOUTLED,LIGHTING
+ZLGTOUTNITE,Num,Imputation indicator for LGTOUTNITE,LIGHTING
+ZLOCRFRI2,Num,Imputation indicator for LOCRFRI2,APPLIANCES
+ZLPGPAY,Num,Imputation indicator for LPGPAY,ENERGY BILLS
+ZMICRO,Num,Imputation indicator for MICRO,APPLIANCES
+ZMONEYPY,Num,Imputation indicator for MONEYPY,HOUSEHOLD CHARACTERISTICS
+ZMONPOOL,Num,Imputation indicator for MONPOOL,YOUR HOME
+ZMONTUB,Num,Imputation indicator for MONTUB,YOUR HOME
+ZMORETHAN1H2O,Num,Imputation indicator for MORETHAN1H2O,WATER HEATING
+ZNCOMBATH,Num,Imputation indicator for NCOMBATH,YOUR HOME
+ZNGPAY,Num,Imputation indicator for NGPAY,ENERGY BILLS
+ZNHAFBATH,Num,Imputation indicator for NHAFBATH,YOUR HOME
+ZNHSLDMEM,Num,Imputation indicator for NHSLDMEM,HOUSEHOLD CHARACTERISTICS
+ZNOACBROKE,Num,Imputation indicator for NOACBROKE,ENERGY ASSISTANCE
+ZNOACDAYS,Num,Imputation indicator for NOACDAYS,ENERGY ASSISTANCE
+ZNOACEL,Num,Imputation indicator for NOACEL,ENERGY ASSISTANCE
+ZNOACHELP,Num,Imputation indicator for NOACHELP,ENERGY ASSISTANCE
+ZNOHEATBROKE,Num,Imputation indicator for NOHEATBROKE,ENERGY ASSISTANCE
+ZNOHEATBULK,Num,Imputation indicator for NOHEATBULK,ENERGY ASSISTANCE
+ZNOHEATDAYS,Num,Imputation indicator for NOHEATDAYS,ENERGY ASSISTANCE
+ZNOHEATEL,Num,Imputation indicator for NOHEATEL,ENERGY ASSISTANCE
+ZNOHEATHELP,Num,Imputation indicator for NOHEATHELP,ENERGY ASSISTANCE
+ZNOHEATNG,Num,Imputation indicator for NOHEATNG,ENERGY ASSISTANCE
+ZNUMADULT1,Num,Imputation indicator for NUMADULT1,HOUSEHOLD CHARACTERISTICS
+ZNUMADULT2,Num,Imputation indicator for NUMADULT2,HOUSEHOLD CHARACTERISTICS
+ZNUMCFAN,Num,Imputation indicator for NUMCFAN,AIR CONDITIONING
+ZNUMCHILD,Num,Imputation indicator for NUMCHILD,HOUSEHOLD CHARACTERISTICS
+ZNUMDLHP,Num,Imputation indicator for NUMDLHP,SPACE HEATING
+ZNUMDLHPAC,Num,Imputation indicator for NUMDLHPAC,AIR CONDITIONING
+ZNUMFIREPLC,Num,Imputation indicator for NUMFIREPLC,SPACE HEATING
+ZNUMFLOORFAN,Num,Imputation indicator for NUMFLOORFAN,AIR CONDITIONING
+ZNUMFREEZ,Num,Imputation indicator for NUMFREEZ,APPLIANCES
+ZNUMFRIG,Num,Imputation indicator for NUMFRIG,APPLIANCES
+ZNUMLAPTOP,Num,Imputation indicator for NUMLAPTOP,ELECTRONICS
+ZNUMMEAL,Num,Imputation indicator for NUMMEAL,APPLIANCES
+ZNUMPORTAC,Num,Imputation indicator for NUMPORTAC,AIR CONDITIONING
+ZNUMPORTDEHUM,Num,Imputation indicator for NUMPORTDEHUM,AIR CONDITIONING
+ZNUMPORTEL,Num,Imputation indicator for NUMPORTEL,SPACE HEATING
+ZNUMPORTHUM,Num,Imputation indicator for NUMPORTHUM,SPACE HEATING
+ZNUMSMPHONE,Num,Imputation indicator for NUMSMPHONE,ELECTRONICS
+ZNUMTABLET,Num,Imputation indicator for NUMTABLET,ELECTRONICS
+ZNUMWWAC,Num,Imputation indicator for NUMWWAC,AIR CONDITIONING
+ZONLNEDUC,Num,Imputation indicator for ONLNEDUC,ELECTRONICS
+ZORIGWIN,Num,Imputation indicator for ORIGWIN,YOUR HOME
+ZOTHROOMS,Num,Imputation indicator for OTHROOMS,YOUR HOME
+ZOUTGRILLFUEL,Num,Imputation indicator for OUTGRILLFUEL,APPLIANCES
+ZOUTLET,Num,Imputation indicator for OUTLET,ENERGY BILLS
+ZOVEN,Num,Imputation indicator for OVEN,APPLIANCES
+ZOVENFUEL,Num,Imputation indicator for OVENFUEL,APPLIANCES
+ZOVENUSE,Num,Imputation indicator for OVENUSE,APPLIANCES
+ZPAYHELP,Num,Imputation indicator for PAYHELP,ENERGY ASSISTANCE
+ZPLAYSTA,Num,Imputation indicator for PLAYSTA,ELECTRONICS
+ZPOOLPUMP,Num,Imputation indicator for POOLPUMP,YOUR HOME
+ZPOWEROUT,Num,Imputation indicator for POWEROUT,ENERGY BILLS
+ZPRKGPLC1,Num,Imputation indicator for PRKGPLC1,YOUR HOME
+ZPRSSCOOK,Num,Imputation indicator for PRSSCOOK,APPLIANCES
+ZRANGE,Num,Imputation indicator for RANGE,APPLIANCES
+ZRANGEFUEL,Num,Imputation indicator for RANGEFUEL,APPLIANCES
+ZRANGEINDT,Num,Imputation indicator for RANGEINDT,APPLIANCES
+ZRCOOKUSE,Num,Imputation indicator for RCOOKUSE,APPLIANCES
+ZRECBATH,Num,Imputation indicator for RECBATH,YOUR HOME
+ZRICECOOK,Num,Imputation indicator for RICECOOK,APPLIANCES
+ZROOFTYPE,Num,Imputation indicator for ROOFTYPE,YOUR HOME
+ZROVENUSE,Num,Imputation indicator for ROVENUSE,APPLIANCES
+ZSCALEB,Num,Imputation indicator for SCALEB,ENERGY ASSISTANCE
+ZSCALEE,Num,Imputation indicator for SCALEE,ENERGY ASSISTANCE
+ZSCALEG,Num,Imputation indicator for SCALEG,ENERGY ASSISTANCE
+ZSDESCENT,Num,Imputation indicator for SDESCENT,HOUSEHOLD CHARACTERISTICS
+ZSEPDVR,Num,Imputation indicator for SEPDVR,ELECTRONICS
+ZSIZEOFGARAGE,Num,Imputation indicator for SIZEOFGARAGE,YOUR HOME
+ZSIZFREEZ,Num,Imputation indicator for SIZFREEZ,APPLIANCES
+ZSIZRFRI1,Num,Imputation indicator for SIZRFRI1,APPLIANCES
+ZSIZRFRI2,Num,Imputation indicator for SIZRFRI2,APPLIANCES
+ZSMARTSPK,Num,Imputation indicator for SMARTSPK,ELECTRONICS
+ZSQFTEST,Num,Imputation indicator for SQFTEST,YOUR HOME
+ZSQFTINCA,Num,Imputation indicator for SQFTINCA,YOUR HOME
+ZSQFTINCB,Num,Imputation indicator for SQFTINCB,YOUR HOME
+ZSQFTINCG,Num,Imputation indicator for SQFTINCG,YOUR HOME
+ZSQFTRANGE,Num,Imputation indicator for SQFTRANGE,YOUR HOME
+ZSSLIGHT,Num,Imputation indicator for SSLIGHT,ELECTRONICS
+ZSSOTHER,Num,Imputation indicator for SSOTHER,ELECTRONICS
+ZSSSECURE,Num,Imputation indicator for SSSECURE,ELECTRONICS
+ZSSTEMP,Num,Imputation indicator for SSTEMP,ELECTRONICS
+ZSSTV,Num,Imputation indicator for SSTV,ELECTRONICS
+ZSTORIES,Num,Imputation indicator for STORIES,YOUR HOME
+ZSWIMPOOL,Num,Imputation indicator for SWIMPOOL,YOUR HOME
+ZTELLDAYS,Num,Imputation indicator for TELLDAYS,ELECTRONICS
+ZTELLWORK,Num,Imputation indicator for TELLWORK,ELECTRONICS
+ZTEMPGONE,Num,Imputation indicator for TEMPGONE,THERMOSTAT
+ZTEMPGONEAC,Num,Imputation indicator for TEMPGONEAC,THERMOSTAT
+ZTEMPHOME,Num,Imputation indicator for TEMPHOME,THERMOSTAT
+ZTEMPHOMEAC,Num,Imputation indicator for TEMPHOMEAC,THERMOSTAT
+ZTEMPNITE,Num,Imputation indicator for TEMPNITE,THERMOSTAT
+ZTEMPNITEAC,Num,Imputation indicator for TEMPNITEAC,THERMOSTAT
+ZTLDESKTOP,Num,Imputation indicator for TLDESKTOP,ELECTRONICS
+ZTLLAPTOP,Num,Imputation indicator for TLLAPTOP,ELECTRONICS
+ZTLMONITOR,Num,Imputation indicator for TLMONITOR,ELECTRONICS
+ZTLOTHER,Num,Imputation indicator for TLOTHER,ELECTRONICS
+ZTLTABLET,Num,Imputation indicator for TLTABLET,ELECTRONICS
+ZTOAST,Num,Imputation indicator for TOAST,APPLIANCES
+ZTOASTOVN,Num,Imputation indicator for TOASTOVN,APPLIANCES
+ZTOPFRONT,Num,Imputation indicator for TOPFRONT,APPLIANCES
+ZTREESHAD,Num,Imputation indicator for TREESHAD,YOUR HOME
+ZTVAUDIOSYS,Num,Imputation indicator for TVAUDIOSYS,ELECTRONICS
+ZTVCOLOR,Num,Imputation indicator for TVCOLOR,ELECTRONICS
+ZTVONWD1,Num,Imputation indicator for TVONWD1,ELECTRONICS
+ZTVONWD2,Num,Imputation indicator for TVONWD2,ELECTRONICS
+ZTVONWD3,Num,Imputation indicator for TVONWD3,ELECTRONICS
+ZTVONWE1,Num,Imputation indicator for TVONWE1,ELECTRONICS
+ZTVONWE2,Num,Imputation indicator for TVONWE2,ELECTRONICS
+ZTVONWE3,Num,Imputation indicator for TVONWE3,ELECTRONICS
+ZTVSIZE1,Num,Imputation indicator for TVSIZE1,ELECTRONICS
+ZTVSIZE2,Num,Imputation indicator for TVSIZE2,ELECTRONICS
+ZTVSIZE3,Num,Imputation indicator for TVSIZE3,ELECTRONICS
+ZTVTYPE1,Num,Imputation indicator for TVTYPE1,ELECTRONICS
+ZTVTYPE2,Num,Imputation indicator for TVTYPE2,ELECTRONICS
+ZTVTYPE3,Num,Imputation indicator for TVTYPE3,ELECTRONICS
+ZTVUSE1,Num,Imputation indicator for TVUSE1,ELECTRONICS
+ZTVUSE2,Num,Imputation indicator for TVUSE2,ELECTRONICS
+ZTVUSE3,Num,Imputation indicator for TVUSE3,ELECTRONICS
+ZTYPEGLASS,Num,Imputation indicator for TYPEGLASS,YOUR HOME
+ZTYPERFR1,Num,Imputation indicator for TYPERFR1,APPLIANCES
+ZTYPERFR2,Num,Imputation indicator for TYPERFR2,APPLIANCES
+ZTYPETHERM,Num,Imputation indicator for TYPETHERM,THERMOSTAT
+ZUGASHERE,Num,Imputation indicator for UGASHERE,YOUR HOME
+ZUPRTFRZR,Num,Imputation indicator for UPRTFRZR,APPLIANCES
+ZUSECFAN,Num,Imputation indicator for USECFAN,AIR CONDITIONING
+ZUSECOFFEE,Num,Imputation indicator for USECOFFEE,APPLIANCES
+ZUSEDEHUM,Num,Imputation indicator for USEDEHUM,AIR CONDITIONING
+ZUSEEQUIPAUX,Num,Imputation indicator for USEEQUIPAUX,SPACE HEATING
+ZUSEHUMID,Num,Imputation indicator for USEHUMID,SPACE HEATING
+ZVCR,Num,Imputation indicator for VCR,ELECTRONICS
+ZWALLTYPE,Num,Imputation indicator for WALLTYPE,YOUR HOME
+ZWASHLOAD,Num,Imputation indicator for WASHLOAD,APPLIANCES
+ZWASHTEMP,Num,Imputation indicator for WASHTEMP,APPLIANCES
+ZWHEATAGE,Num,Imputation indicator for WHEATAGE,WATER HEATING
+ZWHEATBKT,Num,Imputation indicator for WHEATBKT,WATER HEATING
+ZWHEATSIZ,Num,Imputation indicator for WHEATSIZ,WATER HEATING
+ZWHYPOWEROUT,Num,Imputation indicator for WHYPOWEROUT,ENERGY BILLS
+ZWINDOWS,Num,Imputation indicator for WINDOWS,YOUR HOME
+ZWINECHILL,Num,Imputation indicator for WINECHILL,APPLIANCES
+ZWINFRAME,Num,Imputation indicator for WINFRAME,YOUR HOME
+ZYEARMADERANGE,Num,Imputation indicator for YEARMADERANGE,YOUR HOME
+ZTOTROOMS,Num,Imputation indicator for TOTROOMS,YOUR HOME
+ZDNTHEAT,Num,Imputation indicator for DNTHEAT,SPACE HEATING
+ZTYPEHUQ,Num,Imputation indicator for TYPEHUQ,YOUR HOME
+ZSTUDIO,Num,Imputation indicator for STUDIO,YOUR HOME
+ZOUTGRILL,Num,Imputation indicator for OUTGRILL,APPLIANCES
+ZHOUSEHOLDER_RACE,Num,Imputation indicator for HOUSEHOLDER_RACE,HOUSEHOLD CHARACTERISTICS
+ZACEQUIPM_PUB,Num,Imputation indicator for ACEQUIPM_PUB,AIR CONDITIONING
+ZACEQUIPAUXTYPE_PUB,Num,Imputation indicator for ACEQUIPAUXTYPE_PUB,AIR CONDITIONING
+NWEIGHT,Num,Final Analysis Weight,WEIGHTS
+NWEIGHT1,Num,Final Analysis Weight for replicate 1,WEIGHTS
+NWEIGHT2,Num,Final Analysis Weight for replicate 2,WEIGHTS
+NWEIGHT3,Num,Final Analysis Weight for replicate 3,WEIGHTS
+NWEIGHT4,Num,Final Analysis Weight for replicate 4,WEIGHTS
+NWEIGHT5,Num,Final Analysis Weight for replicate 5,WEIGHTS
+NWEIGHT6,Num,Final Analysis Weight for replicate 6,WEIGHTS
+NWEIGHT7,Num,Final Analysis Weight for replicate 7,WEIGHTS
+NWEIGHT8,Num,Final Analysis Weight for replicate 8,WEIGHTS
+NWEIGHT9,Num,Final Analysis Weight for replicate 9,WEIGHTS
+NWEIGHT10,Num,Final Analysis Weight for replicate 10,WEIGHTS
+NWEIGHT11,Num,Final Analysis Weight for replicate 11,WEIGHTS
+NWEIGHT12,Num,Final Analysis Weight for replicate 12,WEIGHTS
+NWEIGHT13,Num,Final Analysis Weight for replicate 13,WEIGHTS
+NWEIGHT14,Num,Final Analysis Weight for replicate 14,WEIGHTS
+NWEIGHT15,Num,Final Analysis Weight for replicate 15,WEIGHTS
+NWEIGHT16,Num,Final Analysis Weight for replicate 16,WEIGHTS
+NWEIGHT17,Num,Final Analysis Weight for replicate 17,WEIGHTS
+NWEIGHT18,Num,Final Analysis Weight for replicate 18,WEIGHTS
+NWEIGHT19,Num,Final Analysis Weight for replicate 19,WEIGHTS
+NWEIGHT20,Num,Final Analysis Weight for replicate 20,WEIGHTS
+NWEIGHT21,Num,Final Analysis Weight for replicate 21,WEIGHTS
+NWEIGHT22,Num,Final Analysis Weight for replicate 22,WEIGHTS
+NWEIGHT23,Num,Final Analysis Weight for replicate 23,WEIGHTS
+NWEIGHT24,Num,Final Analysis Weight for replicate 24,WEIGHTS
+NWEIGHT25,Num,Final Analysis Weight for replicate 25,WEIGHTS
+NWEIGHT26,Num,Final Analysis Weight for replicate 26,WEIGHTS
+NWEIGHT27,Num,Final Analysis Weight for replicate 27,WEIGHTS
+NWEIGHT28,Num,Final Analysis Weight for replicate 28,WEIGHTS
+NWEIGHT29,Num,Final Analysis Weight for replicate 29,WEIGHTS
+NWEIGHT30,Num,Final Analysis Weight for replicate 30,WEIGHTS
+NWEIGHT31,Num,Final Analysis Weight for replicate 31,WEIGHTS
+NWEIGHT32,Num,Final Analysis Weight for replicate 32,WEIGHTS
+NWEIGHT33,Num,Final Analysis Weight for replicate 33,WEIGHTS
+NWEIGHT34,Num,Final Analysis Weight for replicate 34,WEIGHTS
+NWEIGHT35,Num,Final Analysis Weight for replicate 35,WEIGHTS
+NWEIGHT36,Num,Final Analysis Weight for replicate 36,WEIGHTS
+NWEIGHT37,Num,Final Analysis Weight for replicate 37,WEIGHTS
+NWEIGHT38,Num,Final Analysis Weight for replicate 38,WEIGHTS
+NWEIGHT39,Num,Final Analysis Weight for replicate 39,WEIGHTS
+NWEIGHT40,Num,Final Analysis Weight for replicate 40,WEIGHTS
+NWEIGHT41,Num,Final Analysis Weight for replicate 41,WEIGHTS
+NWEIGHT42,Num,Final Analysis Weight for replicate 42,WEIGHTS
+NWEIGHT43,Num,Final Analysis Weight for replicate 43,WEIGHTS
+NWEIGHT44,Num,Final Analysis Weight for replicate 44,WEIGHTS
+NWEIGHT45,Num,Final Analysis Weight for replicate 45,WEIGHTS
+NWEIGHT46,Num,Final Analysis Weight for replicate 46,WEIGHTS
+NWEIGHT47,Num,Final Analysis Weight for replicate 47,WEIGHTS
+NWEIGHT48,Num,Final Analysis Weight for replicate 48,WEIGHTS
+NWEIGHT49,Num,Final Analysis Weight for replicate 49,WEIGHTS
+NWEIGHT50,Num,Final Analysis Weight for replicate 50,WEIGHTS
+NWEIGHT51,Num,Final Analysis Weight for replicate 51,WEIGHTS
+NWEIGHT52,Num,Final Analysis Weight for replicate 52,WEIGHTS
+NWEIGHT53,Num,Final Analysis Weight for replicate 53,WEIGHTS
+NWEIGHT54,Num,Final Analysis Weight for replicate 54,WEIGHTS
+NWEIGHT55,Num,Final Analysis Weight for replicate 55,WEIGHTS
+NWEIGHT56,Num,Final Analysis Weight for replicate 56,WEIGHTS
+NWEIGHT57,Num,Final Analysis Weight for replicate 57,WEIGHTS
+NWEIGHT58,Num,Final Analysis Weight for replicate 58,WEIGHTS
+NWEIGHT59,Num,Final Analysis Weight for replicate 59,WEIGHTS
+NWEIGHT60,Num,Final Analysis Weight for replicate 60,WEIGHTS
+KWH,Num,"Total electricity use, in kilowatthours, 2020, including self-generation of solar power",End-use Model
+BTUEL,Num,"Total electricity use, in thousand Btu, 2020, including self-generation of solar power",End-use Model
+DOLLAREL,Num,"Total electricity cost, in dollars, 2020",End-use Model
+ELXBTU,Num,Conversion factor from kilowatthours to thousand Btu,End-use Model
+PERIODEL,Num,Number of days covered by Energy Supplier Survey electricity billing data and used to calculate annual consumption and expenditures,End-use Model
+ZELAMOUNT,Num,Imputation flag for total electricity use,End-use Model
+KWHSPH,Num,"Calibrated electricity usage for space heating, main and secondary, in kilowatt-hours, 2020",End-use Model
+KWHCOL,Num,"Calibrated electricity usage for space cooling (central air conditioning, individual units, and evaporative coolers), in kilowatthours, 2020",End-use Model
+KWHWTH,Num,"Calibrated electricity usage for water heating, main and secondary, in kilowatthours, 2020",End-use Model
+KWHRFG,Num,"Calibrated electricity usage for all refrigerators, in kilowatthours, 2020",End-use Model
+KWHRFG1,Num,"Calibrated electricity usage for first refrigerators, in kilowatt-hours, 2020",End-use Model
+KWHRFG2,Num,"Calibrated electricity usage for second refrigerators, in kilowatt-hours, 2020",End-use Model
+KWHFRZ,Num,"Calibrated electricity usage for freezers, in kilowatt-hours, 2020",End-use Model
+KWHCOK,Num,"Calibrated electricity usage for cooking (cooktops, ovens, and ranges), in kilowatt-hours, 2020",End-use Model
+KWHMICRO,Num,"Calibrated electricity usage for microwaves, in kilowatt-hours, 2020",End-use Model
+KWHCW,Num,"Calibrated electricity usage for clothes washers, in kilowatt-hours, 2020",End-use Model
+KWHCDR,Num,"Calibrated electricity usage for clothes dryers, in kilowatt-hours, 2020",End-use Model
+KWHDWH,Num,"Calibrated electricity usage for dishwashers, in kilowatt-hours, 2020",End-use Model
+KWHLGT,Num,"Calibrated electricity usage for indoor and outdoor lighting, in kilowatthours, 2020",End-use Model
+KWHTVREL,Num,"Calibrated electricity usage for televisions and related peripherals, in kilowatt-hours, 2020",End-use Model
+KWHTV1,Num,"Calibrated electricity usage for first televisions, in kilowatt-hours, 2020",End-use Model
+KWHTV2,Num,"Calibrated electricity usage for second televisions, in kilowatt-hours, 2020",End-use Model
+KWHTV3,Num,"Calibrated electricity usage for third televisions, in kilowatt-hours, 2020",End-use Model
+KWHAHUHEAT,Num,"Calibrated electricity usage for distributing space heating via furnace fans and boiler pumps, in kilowatt-hours, 2020",End-use Model
+KWHAHUCOL,Num,"Calibrated electricity usage for furnace fans used for cooling, in kilowatt-hours, 2020",End-use Model
+KWHCFAN,Num,"Calibrated electricity usage for ceiling fans, in kilowatt-hours, 2020",End-use Model
+KWHDHUM,Num,"Calibrated electricity usage for dehumidifiers, in kilowatt-hours, 2020",End-use Model
+KWHHUM,Num,"Calibrated electricity usage for humidifiers, in kilowatt-hours, 2020",End-use Model
+KWHPLPMP,Num,"Calibrated electricity usage for swimming pool pumps, in kilowatt-hours, 2020",End-use Model
+KWHHTBPMP,Num,"Calibrated electricity usage for hot tub pumps, in kilowatt-hours, 2020",End-use Model
+KWHHTBHEAT,Num,"Calibrated electricity usage for hot tub heaters, in kilowatt-hours, 2020",End-use Model
+KWHEVCHRG,Num,"Calibrated electricity usage for charging electric vehicles, in kilowatt-hours, 2020",End-use Model
+KWHNEC,Num,"Calibrated electricity usage for other purposes not elsewhere classified, in kilowatt-hours, 2020",End-use Model
+KWHOTH,Num,"Calibrated electricity usage for end uses other than space heating, space cooling, water heating, and refrigerators, in kilowatt-hours, 2020",End-use Model
+BTUELSPH,Num,"Calibrated electricity usage for space heating, main and secondary, in thousand Btu, 2020",End-use Model
+BTUELCOL,Num,"Calibrated electricity usage for space cooling (central air conditioning, individual units, and evaporative coolers), in thousand Btu, 2020",End-use Model
+BTUELWTH,Num,"Calibrated electricity usage for water heating, main and secondary, in thousand Btu, 2020",End-use Model
+BTUELRFG,Num,"Calibrated electricity usage for all refrigerators, in thousand Btu, 2020",End-use Model
+BTUELRFG1,Num,"Calibrated electricity usage for first refrigerators, in thousand Btu, 2020",End-use Model
+BTUELRFG2,Num,"Calibrated electricity usage for second refrigerators, in thousand Btu, 2020",End-use Model
+BTUELFRZ,Num,"Calibrated electricity usage for freezers, in thousand Btu, 2020",End-use Model
+BTUELCOK,Num,"Calibrated electricity usage for cooking (cooktops, ovens, and ranges), in thousand Btu, 2020",End-use Model
+BTUELMICRO,Num,"Calibrated electricity usage for microwaves, in thousand Btu, 2020",End-use Model
+BTUELCW,Num,"Calibrated electricity usage for clothes washers, in thousand Btu, 2020",End-use Model
+BTUELCDR,Num,"Calibrated electricity usage for clothes dryers, in thousand Btu, 2020",End-use Model
+BTUELDWH,Num,"Calibrated electricity usage for dishwashers, in thousand Btu, 2020",End-use Model
+BTUELLGT,Num,"Calibrated electricity usage for indoor and outdoor lighting, in thousand Btu, 2020",End-use Model
+BTUELTVREL,Num,"Calibrated electricity usage for televisions and related peripherals, in thousand Btu, 2020",End-use Model
+BTUELTV1,Num,"Calibrated electricity usage for first televisions, in thousand Btu, 2020",End-use Model
+BTUELTV2,Num,"Calibrated electricity usage for second televisions, in thousand Btu, 2020",End-use Model
+BTUELTV3,Num,"Calibrated electricity usage for third televisions, in thousand Btu, 2020",End-use Model
+BTUELAHUHEAT,Num,"Calibrated electricity usage for distributing space heating via furnace fans and boiler pumps, in thousand Btu, 2020",End-use Model
+BTUELAHUCOL,Num,"Calibrated electricity usage for furnace fans used for cooling, in thousand Btu, 2020",End-use Model
+BTUELCFAN,Num,"Calibrated electricity usage for ceiling fans, in thousand Btu, 2020",End-use Model
+BTUELDHUM,Num,"Calibrated electricity usage for dehumidifiers, in thousand Btu, 2020",End-use Model
+BTUELHUM,Num,"Calibrated electricity usage for humidifiers, in thousand Btu, 2020",End-use Model
+BTUELPLPMP,Num,"Calibrated electricity usage for swimming pool pumps, in thousand Btu, 2020",End-use Model
+BTUELHTBPMP,Num,"Calibrated electricity usage for hot tub pumps, in thousand Btu, 2020",End-use Model
+BTUELHTBHEAT,Num,"Calibrated electricity usage for hot tub heaters, in thousand Btu, 2020",End-use Model
+BTUELEVCHRG,Num,"Calibrated electricity usage for charging electric vehicles, in thousand Btu, 2020",End-use Model
+BTUELNEC,Num,"Calibrated electricity usage for other purposes not elsewhere classified, in thousand Btu, 2020",End-use Model
+BTUELOTH,Num,"Calibrated electricity usage for end uses other than space heating, space cooling, water heating, and refrigerators, in thousand Btu, 2020",End-use Model
+DOLELSPH,Num,"Calibrated electricity cost for space heating, main and secondary, in US dollars, 2020",End-use Model
+DOLELCOL,Num,"Calibrated electricity cost for space cooling (central air conditioning, individual units, and evaporative coolers), in US dollars, 2020",End-use Model
+DOLELWTH,Num,"Calibrated electricity cost for water heating, main and secondary, in US dollars, 2020",End-use Model
+DOLELRFG,Num,"Calibrated electricity cost for all refrigerators, in US dollars, 2020",End-use Model
+DOLELRFG1,Num,"Calibrated electricity cost for first refrigerators, in US dollars, 2020",End-use Model
+DOLELRFG2,Num,"Calibrated electricity cost for second refrigerators, in US dollars, 2020",End-use Model
+DOLELFRZ,Num,"Calibrated electricity cost for freezers, in US dollars, 2020",End-use Model
+DOLELCOK,Num,"Calibrated electricity cost for cooking (cooktops, ovens, and ranges), in US dollars, 2020",End-use Model
+DOLELMICRO,Num,"Calibrated electricity cost for microwaves, in US dollars, 2020",End-use Model
+DOLELCW,Num,"Calibrated electricity cost for clothes washers, in US dollars, 2020",End-use Model
+DOLELCDR,Num,"Calibrated electricity cost for clothes dryers, in US dollars, 2020",End-use Model
+DOLELDWH,Num,"Calibrated electricity cost for dishwashers, in US dollars, 2020",End-use Model
+DOLELLGT,Num,"Calibrated electricity cost for indoor and outdoor lighting, in US dollars, 2020",End-use Model
+DOLELTVREL,Num,"Calibrated electricity cost for televisions and related peripherals, in US dollars, 2020",End-use Model
+DOLELTV1,Num,"Calibrated electricity cost for first televisions, in US dollars, 2020",End-use Model
+DOLELTV2,Num,"Calibrated electricity cost for second televisions, in US dollars, 2020",End-use Model
+DOLELTV3,Num,"Calibrated electricity cost for third televisions, in US dollars, 2020",End-use Model
+DOLELAHUHEAT,Num,"Calibrated electricity cost for distributing space heating via furnace fans and boiler pumps, in US dollars, 2020",End-use Model
+DOLELAHUCOL,Num,"Calibrated electricity cost for furnace fans used for cooling, in US dollars, 2020",End-use Model
+DOLELCFAN,Num,"Calibrated electricity cost for ceiling fans, in US dollars, 2020",End-use Model
+DOLELDHUM,Num,"Calibrated electricity cost for dehumidifiers, in US dollars, 2020",End-use Model
+DOLELHUM,Num,"Calibrated electricity cost for humidifiers, in US dollars, 2020",End-use Model
+DOLELPLPMP,Num,"Calibrated electricity cost for swimming pool pumps, in US dollars, 2020",End-use Model
+DOLELHTBPMP,Num,"Calibrated electricity cost for hot tub pumps, in US dollars, 2020",End-use Model
+DOLELHTBHEAT,Num,"Calibrated electricity cost for hot tub heaters, in US dollars, 2020",End-use Model
+DOLELEVCHRG,Num,"Calibrated electricity cost for charging electric vehicles, in US dollars, 2020",End-use Model
+DOLELNEC,Num,"Calibrated electricity cost for other purposes not elsewhere classified, in US dollars, 2020",End-use Model
+DOLELOTH,Num,"Calibrated electricity cost for end uses other than space heating, space cooling, water heating, and refrigerators, in US dollars, 2020",End-use Model
+CUFEETNG,Num,"Total natural gas use, in hundred cubic feet, 2020",End-use Model
+BTUNG,Num,"Total natural gas use, in thousand Btu, 2020",End-use Model
+DOLLARNG,Num,"Total natural gas cost, in dollars, 2020",End-use Model
+NGXBTU,Num,"Conversion factor from hundred cubic feet of natural gas to thousand Btu, including both heat content and housing unit elevation",End-use Model
+PERIODNG,Num,Number of days covered by Energy Supplier Survey natural gas billing data and used to calculate annual consumption and expenditures,End-use Model
+ZNGAMOUNT,Num,Imputation flag for total natural gas use,End-use Model
+BTUNGSPH,Num,"Calibrated natural gas usage for space heating, main and secondary, in thousand Btu, 2020",End-use Model
+BTUNGWTH,Num,"Calibrated natural gas usage for water heating, main and secondary, in thousand Btu, 2020",End-use Model
+BTUNGCOK,Num,"Calibrated natural gas usage for cooking (cooktops, ovens, and ranges), in thousand Btu, 2020",End-use Model
+BTUNGCDR,Num,"Calibrated natural gas usage for clothes dryers, in thousand Btu, 2020",End-use Model
+BTUNGPLHEAT,Num,"Calibrated natural gas usage for swimming pool heaters, in thousand Btu, 2020",End-use Model
+BTUNGHTBHEAT,Num,"Calibrated natural gas usage for hot tub heaters, in thousand Btu, 2020",End-use Model
+BTUNGNEC,Num,"Calibrated natural gas usage for other purposes not elsewhere classified, in thousand Btu, 2020",End-use Model
+BTUNGOTH,Num,"Calibrated natural gas usage for end uses other than space heating and water heating, in thousand Btu, 2020",End-use Model
+CUFEETNGSPH,Num,"Calibrated natural gas usage for space heating, main and secondary, in hundred cubic feet, 2020",End-use Model
+CUFEETNGWTH,Num,"Calibrated natural gas usage for water heating, main and secondary, in hundred cubic feet, 2020",End-use Model
+CUFEETNGCOK,Num,"Calibrated natural gas usage for cooking (cooktops, ovens, and ranges), in hundred cubic feet, 2020",End-use Model
+CUFEETNGCDR,Num,"Calibrated natural gas usage for clothes dryers, in hundred cubic feet, 2020",End-use Model
+CUFEETNGPLHEAT,Num,"Calibrated natural gas usage for swimming pool heaters, in hundred cubic feet, 2020",End-use Model
+CUFEETNGHTBHEAT,Num,"Calibrated natural gas usage for hot tub heaters, in hundred cubic feet, 2020",End-use Model
+CUFEETNGNEC,Num,"Calibrated natural gas usage for other purposes not elsewhere classified, in hundred cubic feet, 2020",End-use Model
+CUFEETNGOTH,Num,"Calibrated natural gas usage for end uses other than space heating and water heating, in hundred cubic feet, 2020",End-use Model
+DOLNGSPH,Num,"Calibrated natural gas cost for space heating, main and secondary, in US dollars, 2020",End-use Model
+DOLNGWTH,Num,"Calibrated natural gas cost for water heating, main and secondary, in US dollars, 2020",End-use Model
+DOLNGCOK,Num,"Calibrated natural gas cost for cooking (cooktops, ovens, and ranges), in US dollars, 2020",End-use Model
+DOLNGCDR,Num,"Calibrated natural gas cost for clothes dryers, in US dollars, 2020",End-use Model
+DOLNGPLHEAT,Num,"Calibrated natural gas cost for swimming pool heaters, in US dollars, 2020",End-use Model
+DOLNGHTBHEAT,Num,"Calibrated natural gas cost for hot tub heaters, in US dollars, 2020",End-use Model
+DOLNGNEC,Num,"Calibrated natural gas cost for other purposes not elsewhere classified, in US dollars, 2020",End-use Model
+DOLNGOTH,Num,"Calibrated natural gas cost for end uses other than space heating and water heating, in US dollars, 2020",End-use Model
+GALLONLP,Num,"Total propane use, in gallons, 2020",End-use Model
+BTULP,Num,"Total propane use, in thousand Btu, 2020",End-use Model
+DOLLARLP,Num,"Total propane cost, in dollars, 2020",End-use Model
+LPXBTU,Num,Conversion factor from gallons of propane to thousand Btu,End-use Model
+PERIODLP,Num,Number of days covered by Energy Supplier Survey propane delivery data and used to calculate annual consumption and expenditures,End-use Model
+ZLPAMOUNT,Num,Imputation flag for total propane use,End-use Model
+BTULPSPH,Num,"Calibrated propane usage for space heating, main and secondary, in thousand Btu, 2020",End-use Model
+BTULPWTH,Num,"Calibrated propane usage for water heating, main and secondary, in thousand Btu, 2020",End-use Model
+BTULPCOK,Num,"Calibrated propane usage for cooking (cooktops, ovens, and ranges), in thousand Btu, 2020",End-use Model
+BTULPCDR,Num,"Calibrated propane usage for clothes dryers, in thousand Btu, 2020",End-use Model
+BTULPNEC,Num,"Calibrated propane usage for other purposes not elsewhere classified, in thousand Btu, 2020",End-use Model
+BTULPOTH,Num,"Calibrated propane usage for end uses other than space heating and water heating, in thousand Btu, 2020",End-use Model
+GALLONLPSPH,Num,"Calibrated propane usage for space heating, main and secondary, in gallons, 2020",End-use Model
+GALLONLPWTH,Num,"Calibrated propane usage for water heating, main and secondary, in gallons, 2020",End-use Model
+GALLONLPCOK,Num,"Calibrated propane usage for cooking (cooktops, ovens, and ranges), in gallons, 2020",End-use Model
+GALLONLPCDR,Num,"Calibrated propane usage for clothes dryers, in gallons, 2020",End-use Model
+GALLONLPNEC,Num,"Calibrated propane usage for other purposes not elsewhere classified, in gallons, 2020",End-use Model
+GALLONLPOTH,Num,"Calibrated propane usage for end uses other than space heating and water heating, in gallons, 2020",End-use Model
+DOLLPSPH,Num,"Calibrated propane cost for space heating, main and secondary, in US dollars, 2020",End-use Model
+DOLLPWTH,Num,"Calibrated propane cost for water heating, main and secondary, in US dollars, 2020",End-use Model
+DOLLPCOK,Num,"Calibrated propane cost for cooking (cooktops, ovens, and ranges), in US dollars, 2020",End-use Model
+DOLLPCDR,Num,"Calibrated propane cost for clothes dryers, in US dollars, 2020",End-use Model
+DOLLPNEC,Num,"Calibrated propane cost for other purposes not elsewhere classified, in US dollars, 2020",End-use Model
+DOLLPOTH,Num,"Calibrated propane cost for space heating, in US dollars, 2020",End-use Model
+GALLONFO,Num,"Total fuel oil/kerosene use, in gallons, 2020",End-use Model
+BTUFO,Num,"Total fuel oil/kerosene use, in thousand Btu, 2020",End-use Model
+DOLLARFO,Num,"Total fuel oil/kerosene cost, in dollars, 2020",End-use Model
+FOXBTU,Num,Conversion factor from gallons of fuel oil/kerosene to thousand Btu,End-use Model
+PERIODFO,Num,Number of days covered by Energy Supplier Survey fuel oil/kerosene delivery data and used to calculate annual consumption and expenditures,End-use Model
+ZFOAMOUNT,Num,Imputation flag for total fuel oil/kerosene use,End-use Model
+BTUFOSPH,Num,"Calibrated fuel oil/kerosene usage for space heating, main and secondary, in thousand Btu, 2020",End-use Model
+BTUFOWTH,Num,"Calibrated fuel oil/kerosene usage for water heating, main and secondary, in thousand Btu, 2020",End-use Model
+BTUFONEC,Num,"Calibrated fuel oil/kerosene usage for other purposes not elsewhere classified, in thousand Btu, 2020",End-use Model
+BTUFOOTH,Num,"Calibrated fuel oil/kerosene usage for end uses other than space heating and water heating, in thousand Btu, 2020",End-use Model
+GALLONFOSPH,Num,"Calibrated fuel oil/kerosene usage for space heating, main and secondary, in gallons, 2020",End-use Model
+GALLONFOWTH,Num,"Calibrated fuel oil/kerosene usage for water heating, main and secondary, in gallons, 2020",End-use Model
+GALLONFONEC,Num,"Calibrated fuel oil/kerosene usage for other purposes not elsewhere classified, in gallons, 2020",End-use Model
+GALLONFOOTH,Num,"Calibrated fuel oil/kerosene usage for end uses other than space heating and water heating, in gallons, 2020",End-use Model
+DOLFOSPH,Num,"Calibrated fuel oil/kerosene cost for space heating, main and secondary, in US dollars, 2020",End-use Model
+DOLFOWTH,Num,"Calibrated fuel oil/kerosene cost for water heating, main and secondary, in US dollars, 2020",End-use Model
+DOLFONEC,Num,"Calibrated fuel oil/kerosene cost for other purposes not elsewhere classified, in US dollars, 2020",End-use Model
+DOLFOOTH,Num,"Calibrated fuel oil/kerosene usage for end uses other than space heating and water heating, in US dollars, 2020",End-use Model
+BTUWD,Num,"Total wood use, in thousand Btu, 2020",End-use Model
+ZWDAMOUNT,Num,Imputation flag for total wood use,End-use Model
+TOTALBTUSPH,Num,"Total usage for space heating including electricity, natural gas, propane, and fuel oil, in thousand Btu, 2020",End-use Model
+TOTALDOLSPH,Num,"Total cost for space heating including electricity, natural gas, propane, and fuel oil, in dollars, 2020",End-use Model
+TOTALBTUWTH,Num,"Total usage for water heating including electricity, natural gas, propane, and fuel oil, in thousand Btu, 2020",End-use Model
+TOTALDOLWTH,Num,"Total cost for water heating including electricity, natural gas, propane, and fuel oil, in dollars, 2020",End-use Model
+TOTALBTUOTH,Num,"Total usage for 'Other' including electricity, natural gas, propane, and fuel oil, in thousand Btu, 2020",End-use Model
+TOTALDOLOTH,Num,"Total cost for 'Other' including electricity, natural gas, propane, and fuel oil, in dollars, 2020",End-use Model
+TOTALBTU,Num,"Total usage including electricity, natural gas, propane, and fuel oil, in thousand Btu, 2020",End-use Model
+TOTALDOL,Num,"Total cost including electricity, natural gas, propane, and fuel oil, in dollars, 2020",End-use Model
+DBT1,Num,Dry Bulb Design Temperature (F) - temp expected to be exceeded 1% of the time,WEATHER
+DBT99,Num,Dry Bulb Design Temperature (F) - temp expected to be exceeded 99% of the time,WEATHER
+GWT,Num,Annual average ground water temperature (F) for 2020,WEATHER
+WOODTYPE,Num,Wood type used for space heating,SPACE HEATING
+OUTLET,Num,Have outlet within 20 feet of vehicle parking,ENERGY BILLS
+ELECVEH,Num,Household owns or leases an electric vehicle,ENERGY BILLS
+EVCHRGHOME,Num,"EV is charged at home, not imputed",ENERGY BILLS
+EVCHRGAPT,Num,"EV is charged at apartment building or complex, not imputed",ENERGY BILLS
+EVCHRGWKS,Num,"EV is charged at workplace or school, not imputed",ENERGY BILLS
+EVCHRGBUS,Num,"EV is charged at shopping center or business, not imputed",ENERGY BILLS
+EVCHRGMUNI,Num,"EV is charged at municipal parking lot or building, not imputed",ENERGY BILLS
+EVCHRGDLR,Num,"EV is charged at car dealerships, not imputed",ENERGY BILLS
+EVCHRGHWY,Num,"EV is charged at highway rest stops, not imputed",ENERGY BILLS
+EVCHRGOTH,Num,"EV is charged at other public charging stations, not imputed",ENERGY BILLS
+EVHOMEAMT,Num,"Portion of EV charging done at home, not imputed",ENERGY BILLS
+EVCHRGTYPE,Num,"Type of EV charger used at home, not imputed",ENERGY BILLS
