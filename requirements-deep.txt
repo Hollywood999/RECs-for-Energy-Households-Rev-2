@@ -1,0 +1,10 @@
+# Optional deep-tabular comparison (src/model_a_deep.py). Install on top of
+# requirements.txt:  pip install -r requirements-deep.txt
+#
+# For GPU acceleration, install torch from the matching CUDA index first, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+# (CPU-only torch works too, but FT-Transformer is much slower.)
+
+torch                      # PyTorch (FT-Transformer backbone)
+rtdl_revisiting_models     # FT-Transformer implementation
+tabpfn                     # TabPFN (skipped on RECS; see model_a_deep_comparison.md)
